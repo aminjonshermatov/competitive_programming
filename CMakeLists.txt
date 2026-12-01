@@ -21,6 +21,8 @@ add_subdirectory(${PROJECT_SOURCE_DIR}/atcoder)
 #temp
 add_executable(temp temp.cpp)
 
+add_executable(aoc adventofcode/y2026/main.cpp)
+
 # add_executable(spoj spoj/main.cpp)
 
 # add_executable(projecteuler projecteuler/main.cpp)
