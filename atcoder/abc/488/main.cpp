@@ -11,14 +11,6 @@ static constexpr void Print(auto&& ... args) noexcept { ((std::cout << args << '
 static constexpr void Println(auto&& ... args) noexcept { Print(std::forward<decltype(args)>(args)...); std::cout << '\n'; }
 
 static void Solve() {
-  int n;
-  Scan(n);
-  std::vector<int> as(n), bs(n);
-  for (int i = 0; i < n; ++i) {
-    Scan(as[i], bs[i]);
-  }
-
-  
 }
 
 int main() {
